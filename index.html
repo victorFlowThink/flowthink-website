@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FlowThink Tecnologia e Automação — Aplicativos e soluções digitais</title>
+    <meta name="description" content="A FlowThink Tecnologia e Automação desenvolve aplicativos e soluções digitais." />
+
+    <style>
+      :root {
+        --bg: #0b0c10;
+        --card: #12141a;
+        --text: #e6e8ee;
+        --muted: #a7adbb;
+        --accent: #6aa9ff;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: var(--bg); color: var(--text);
+      }
+      .container { max-width: 980px; margin: 0 auto; padding: 24px; }
+      header { padding: 48px 0 16px; }
+      h1 { font-size: 36px; margin: 0 0 8px; }
+      p { line-height: 1.6; color: var(--muted); }
+      .badge {
+        display: inline-block; padding: 6px 10px; border-radius: 999px;
+        background: #1b1f2a; color: var(--text); font-size: 12px; letter-spacing: .3px;
+      }
+      .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+      .card {
+        background: var(--card); padding: 18px; border-radius: 14px; border: 1px solid #1e2230;
+      }
+      .card h2 { margin: 0 0 8px; font-size: 18px; color: var(--text); }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      footer { padding: 24px 0; font-size: 14px; color: var(--muted); }
+      .small { font-size: 14px; color: var(--muted); }
+      .row { display:flex; gap:8px; flex-wrap: wrap; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <span class="badge">Aplicativos • Web • Automação</span>
+        <h1>FlowThink Tecnologia e Automação</h1>
+        <p>
+          Desenvolvemos soluções digitais para <strong>treinamento, produtividade e automação</strong>,
+          com foco em aplicativos mobile e plataformas web.
+        </p>
+      </header>
+
+      <main class="grid">
+        <section class="card">
+          <h2>Sobre a empresa</h2>
+          <p>
+            A <strong>FlowThink Tecnologia LTDA</strong> atua no desenvolvimento de produtos digitais,
+            especialmente <strong>aplicativos mobile</strong> e soluções de automação.
+            Nosso objetivo é transformar conhecimento em experiências simples, práticas e escaláveis.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Produto principal</h2>
+          <p>
+            <strong>Aplicativo de Curso para Garçons</strong> — plataforma de aprendizado móvel
+            para capacitar garçons com conteúdos, trilhas e suporte prático no dia a dia.
+          </p>
+          <p class="small">
+            Em breve disponível na App Store e Google Play.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Dados legais</h2>
+          <p class="row">
+            <span><strong>Razão social:</strong> FlowThink Tecnologia LTDA</span><br/>
+            <span><strong>CNPJ:</strong> 63.673.187/0001-04</span><br/>
+            <span><strong>Cidade/UF:</strong> São Paulo — SP, Brasil</span>
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Contato</h2>
+          <p>
+            E-mail:
+            <a href="mailto:sistemas@flowthink.com.br">sistemas@flowthink.com.br</a><br/>
+            WhatsApp:
+            <a href="https://wa.me/554197880145">(41) 9788-0145</a>
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Política de Privacidade</h2>
+          <p>
+            Leia nossa política:
+            <a href="/privacy.html">Política de Privacidade</a>
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        © <span id="year"></span> FlowThink Tecnologia e Automação. Todos os direitos reservados.
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
